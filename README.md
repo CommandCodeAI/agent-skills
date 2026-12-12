@@ -68,6 +68,7 @@ Skills work seamlessly with **Command Code**  providing consistent, high-quality
 - **[Internal Comms](skills/internal-comms/)** - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - **[Meeting Insights Analyzer](skills/meeting-insights-analyzer/)** - Analyzes meeting transcripts to uncover behavioral patterns including conflict avoidance, speaking ratios, filler words, and leadership style.
 - **[NotebookLM](skills/notebooklm-skill/)** - Query Google NotebookLM notebooks directly for source-grounded, citation-backed answers from Gemini with browser automation, library management, and persistent authentication.
+- **[MCPMails Physical Mail](skills/mcpmails-physical/)** - Send real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, USPS Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) and managed email via remote Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC settlement. Upstream: [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp).
 
 ### Visual Design & Media
 
