@@ -71,6 +71,7 @@ Skills work seamlessly with **Command Code**  providing consistent, high-quality
 
 ### Visual Design & Media
 
+- **[Bump Tools MCP](skills/bump-tools-mcp/)** - Run 36 deterministic non-AI audio mastering, EBU R128 LUFS metering, BPM/key detection, Track Report, Cover Art Studio, Stem Prep, split sheets, royalty CSV auditing, DJ library migration, and guitar rig physics tools via Remote Streamable HTTP MCP (`https://tools.bump.fm/api/mcp`). Upstream: [BumpIntoPresent/bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp).
 - **[Canvas Design](skills/canvas-design/)** - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
 - **[Image Enhancer](skills/image-enhancer/)** - Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation.
 - **[Slack GIF Creator](skills/slack-gif-creator/)** - Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives.
